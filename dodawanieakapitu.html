@@ -1,0 +1,28 @@
+<script>
+    document.querySelector("#test").addEventListener("mousemove", myFunction );
+
+
+    function myFunction(){
+        document.querySelector("#demo").innerHTML = Math.random();
+    }
+
+
+    function removeEvent(){
+        document.querySelector("#test").removeEventListener("mousemove", myFunction );
+    }
+</script>
+
+
+
+
+<button onclick="dodaj()">Dodaj akapit</button>
+<div id="box"></div>
+
+
+<script>
+  function dodaj() {
+        const p = document.createElement("p");
+    p.textContent = "Moje imie";
+    document.getElementById("box").appendChild(p);
+  }
+</script>

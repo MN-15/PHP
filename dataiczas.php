@@ -1,0 +1,14 @@
+<?php
+$rok = date( "Y");
+$miesiac = date( "m");
+$dzien = date( "d");
+echo "$dzien/$misiac/$rok<br>";
+
+
+echo "Today is " . date("Y/m/d"). "<br>";
+echo "Today is " . date("l"). "<br>";
+?>
+
+<?php
+echo "The time is " . date("h:i:sa");
+?>

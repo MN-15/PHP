@@ -1,0 +1,46 @@
+ <h3>removeEventListener() - usuwa obsługę zdarzenia</h3>
+ 
+ <div id="test">
+     <p>To jest DIV</p>
+     <p>kliknij przycisk aby usunąć zdarzenie</p>
+     <button onclick="removeEvent()">usuń zdarzenie</button>
+ </div>
+ <p id="demo"></p>
+ 
+ <style>
+     #test {
+         background-color: coral;
+         border: solid 1px;
+         padding: 50px;
+         color: white;
+     }
+</style>
+
+<script>
+    document.querySelector("#test").addEventListener("mousemove", myFunction );
+
+
+    function myFunction(){
+        document.querySelector("#demo").innerHTML = Math.random();
+    }
+
+
+    function removeEvent(){
+        document.querySelector("#test").removeEventListener("mousemove", myFunction );
+    }
+</script>
+
+
+
+
+<button onclick="dodaj()">Dodaj akapit</button>
+<div id="box"></div>
+
+
+<script>
+  function dodaj() {
+        const p = document.createElement("p");
+    p.textContent = "Moje imie";
+    document.getElementById("box").appendChild(p);
+  }
+</script>

@@ -1,9 +1,7 @@
 <?php
-function add_some_extra(&$string) {
-    $string .= 'and something extra.';
-}
-
-$str = 'This is a string, ';
-add_some_extra($str);
-echo $str;  // outputs 'This is a string, and something extra.'
-?> 
+$foo = 'Bob';      // Przypisanie wartości 'Bob' do $foo
+$bar = &$foo;      // Referencja $foo przez $bar i odwrotnie
+$bar = 'Andy';     // Zmiana wartości przez referencję
+echo $bar;         // Wyświetli: Andy
+echo $foo;         // Wyświetli: Andy (bo $foo jest referencją do $bar)
+?>
