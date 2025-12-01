@@ -1,0 +1,22 @@
+<form>
+    <label>Ustaw wartość liczbową<br>1
+    <input type="range" min="0" max="255" id="zakres">255
+    </label>
+</form><br>
+<p id="wynik" >Kolor tego akapitu będzie się zmieniał.</p>
+
+
+<script>
+    let zakres = document.querySelector("#zakres");
+
+
+    zakres.addEventListener("input", wybierz);
+
+
+    function wybierz() {
+        let wartosc = zakres.value;
+        document.querySelector("#wynik");
+        let kolor = `rgb(${wartosc}, ${wartosc}, ${wartosc})`;
+        document.querySelector("#wynik").style.backgroundColor = kolor;
+    }
+</script>
